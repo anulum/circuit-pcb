@@ -1,0 +1,12 @@
+{
+  "capabilities": [],
+  "claims": [],
+  "evidence_maturity": "architecture_only",
+  "lifecycle": "local_scaffold",
+  "qualified_owned_schema_ids": [],
+  "repository_name": "CIRCUIT-PCB",
+  "source_metadata": {
+    "path": "repository-domain.json",
+    "sha256": "018cbc6c1c404908890fe66d9defe5d616b9eee9063c1ee48c8e10460deeec01"
+  }
+}

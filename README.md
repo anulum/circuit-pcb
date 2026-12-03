@@ -1,0 +1,129 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+Commercial license available
+© Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+© Code 2020–2026 Miroslav Šotek. All rights reserved.
+ORCID: 0009-0009-3560-0851
+Contact: www.anulum.li | protoscience@anulum.li
+CIRCUIT-PCB — repository foundation
+-->
+
+# Circuit PCB
+
+Circuit PCB is being built to design and check printed circuit boards, deterministically and without machine learning in any decision. It covers:
+
+- stackups with frequency- and temperature-dependent materials;
+- the board geometry itself;
+- design rule checks for clearance and creepage, RF, cryogenic stress and manufacturability;
+- panel and test-point plans;
+- lossless layout interchange;
+- board integrity: power-distribution impedance, DC drop and temperature, high-speed and RF channels, and electromagnetic pre-compliance.
+
+Every field solution it needs comes from Circuit Fields.
+
+This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed layout checker, stackup solver, board-integrity analyser or qualified record schema.
+
+**What does not exist yet:**
+- a stackup or layout model, or a design rule checker;
+- a panel, test-point or interchange tool;
+- a board-integrity analyser;
+- a registered runtime record schema;
+- any board design.
+
+## Boundary
+
+**What this project owns:**
+
+| Record | Scope |
+|---|---|
+| Stackup specification | Dielectric, copper and prepreg layers, with permittivity and loss tangent over frequency and temperature, thermal expansion, roughness and controlled-impedance targets |
+| Layout | Outline, cut-outs, keep-outs, placements, copper pours, tracks, vias, differential pairs and fan-out, bound to one compiled netlist |
+| Design rule check report | Clearance and creepage for high voltage, RF via fencing, cryogenic thermal-stress keep-outs and fabrication limits |
+| Panel and test-point plan | Panel array, fiducials, tooling holes, break-away tabs and score lines, and test-point coverage of every net |
+| Layout interchange | Lossless `KiCad` board and IPC-2581C exchange, with a geometric fidelity digest |
+| Power-distribution impedance report | Impedance against its target over frequency, decoupling sensitivity and plane resonances |
+| DC drop and thermal report | Voltage drop, current density in tracks and vias, board temperature and, for cryogenic boards, the heat load per stage |
+| Channel S-parameter witness | S-parameters, impedance bounds, return-path breaks, crosstalk and eye margins of high-speed and RF channels |
+| Electromagnetic pre-compliance report | Loop areas, shielding, and the margin to the equipment owner's emission and interference limits |
+
+**Static imports:** only Circuit Core and Circuit Technology.
+
+**Records read without importing domain code:**
+
+| Source | Records consumed |
+|---|---|
+| Circuit Core and Circuit Technology | entity references, design views, approvals, technology profiles and board profiles |
+| Circuit Components | footprints, 3D bodies and behavioural models |
+| Circuit Schematics | the compiled netlist, isolation domains and the power-tree budget |
+| Circuit Fields | electromagnetic and thermal field results; this repository runs no solver of its own |
+| Circuit Power And Interlocks | clearance, creepage and separation demands of interlock, high-voltage, cryogenic, RF and bio-signal circuits |
+
+**Capability registration and handoffs:**
+- It registers its tool-profile manifest with Circuit Core.
+- It feeds:
+  - layouts, stackups and panel plans to Circuit Assembly for fabrication and assembly release packs;
+  - board-integrity results to Circuit Acceptance;
+  - test-point plans to Circuit Lab;
+  - field-study requests to Circuit Fields.
+
+**Explicit non-claims and operating boundaries:**
+- Every geometry, rule and integrity check is deterministic and uses no machine learning.
+- `KiCad` (`GPL-3.0`) executes strictly as a separate child process over file boundaries.
+- A field solution used here is only as valid as its convergence evidence from Circuit Fields.
+- Pre-compliance results never substitute for accredited electromagnetic-compatibility testing.
+
+## Current tooling
+
+Repository controls inspect:
+- metadata and source attribution;
+- workflows and dependency alignment;
+- native documentation and repository inventory;
+- preflight orchestration.
+
+Metadata declares architecture-only maturity with empty implemented domain capability and claim inventories.
+
+- Use the exact environment in [Contributing](CONTRIBUTING.md).
+- Full CI and preflight belong in CI or in an explicitly admitted pre-push environment.
+- See [Validation](VALIDATION.md) for the maintained validation scope.
+
+## Intended evidence
+
+Every future domain artefact will carry:
+- the platform's common provenance envelope;
+- its source and environment digests;
+- its confidentiality compartment;
+- its explicit verification boundary.
+
+None of the planned record schemas is registered or qualified by this foundation.
+
+## Documentation and support
+
+Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
+
+**Not claimed:**
+- a hosted service, released package or DOI;
+- a public CI status;
+- a board sign-off, a fabricated board or a compliance certificate.
+
+## Licence
+
+Source is licensed under [AGPL-3.0-or-later](LICENSE). Hardware design files, such as board layouts and fabrication data, will be licensed under CERN-OHL-S-2.0 when the first of them is added. A commercial licence is available for both through the contact in [NOTICE](NOTICE.md).
+
+![ANULUM](docs/assets/anulum_logo_company.jpg)
+
+![Fortis Studio](docs/assets/fortis_studio_logo.jpg)
+
+## Text and data mining reservation
+The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
+works in this repository for text and data mining, including the collection of
+this content for, and its use in, training, fine-tuning or evaluating machine
+learning and artificial intelligence models, in accordance with Article 4(3) of
+Directive (EU) 2019/790 and the national provisions transposing it.
+
+No permission for such use has been granted beyond what the licence in
+`LICENSE` grants. This reservation does not change that licence: uses the
+licence permits remain permitted on its terms, including its attribution and
+share-alike conditions.
+
+Reservation made on 2026-12-03. Requests for permission: contact the
+rightsholder through the contact listed in this repository.
