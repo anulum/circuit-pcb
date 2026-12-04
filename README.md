@@ -10,6 +10,11 @@ CIRCUIT-PCB — repository foundation
 
 # Circuit PCB
 
+[![Repository correctness](https://github.com/anulum/circuit-pcb/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anulum/circuit-pcb/actions/workflows/ci.yml)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/anulum)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-anulum-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/anulum)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
+
 Circuit PCB is being built to design and check printed circuit boards, deterministically and without machine learning in any decision. It covers:
 
 - stackups with frequency- and temperature-dependent materials;
@@ -20,6 +25,8 @@ Circuit PCB is being built to design and check printed circuit boards, determini
 - board integrity: power-distribution impedance, DC drop and temperature, high-speed and RF channels, and electromagnetic pre-compliance.
 
 Every field solution it needs comes from Circuit Fields.
+
+Circuit PCB is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md) shows the whole programme and where this repository sits in it.
 
 This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed layout checker, stackup solver, board-integrity analyser or qualified record schema.
 

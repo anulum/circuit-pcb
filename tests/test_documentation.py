@@ -576,3 +576,45 @@ def test_changed_root_policy_requires_a_fresh_native_build(candidate: Path) -> N
     )
     assert built.returncode == 0, built.stdout + built.stderr
     assert _codes(candidate) == (0, set())
+
+
+SPONSOR_IMAGE = (
+    "https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa"
+    "?logo=githubsponsors&logoColor=white"
+)
+COFFEE_IMAGE = (
+    "https://img.shields.io/badge/Buy%20Me%20a%20Coffee-anulum-ffdd00"
+    "?logo=buymeacoffee&logoColor=black"
+)
+LICENCE_IMAGE = "https://img.shields.io/badge/License-AGPL_v3-blue.svg"
+SUPPORT_BADGES = (
+    "[![Sponsor](" + SPONSOR_IMAGE + ")](https://github.com/sponsors/anulum)",
+    "[![Buy Me a Coffee](" + COFFEE_IMAGE + ")](https://buymeacoffee.com/anulum)",
+    "[![License: AGPL v3](" + LICENCE_IMAGE + ")](https://www.gnu.org/licenses/agpl-3.0)",
+)
+
+
+@pytest.mark.parametrize("badge", SUPPORT_BADGES)
+def test_exact_support_badges_are_accepted(candidate: Path, badge: str) -> None:
+    """Accept the three static support badges whose targets are live destinations."""
+    path = candidate / "README.md"
+    path.write_text(path.read_text() + "\n\n" + badge + "\n")
+    assert _codes(candidate) == (0, set())
+
+
+@pytest.mark.parametrize(
+    "image",
+    [
+        LICENCE_IMAGE + "x",
+        "https://img.shields.io/badge/License-MIT-blue.svg",
+        SPONSOR_IMAGE + "&x=1",
+        COFFEE_IMAGE.replace("anulum", "other"),
+        "https://img.shields.io/badge/coverage-100%25-green",
+    ],
+)
+def test_other_shields_images_stay_refused(candidate: Path, image: str) -> None:
+    """Refuse every shields image other than the three exact support badges."""
+    path = candidate / "README.md"
+    badge = "[![badge](" + image + ")](https://example.invalid/)"
+    path.write_text(path.read_text() + "\n\n" + badge + "\n")
+    assert "unsupported_publication_claim" in _codes(candidate)[1]
