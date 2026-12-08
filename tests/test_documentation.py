@@ -102,8 +102,9 @@ def test_actual_api_cli_make_and_normal_docs_hook(candidate: Path) -> None:
         ["make", "docs"],
         [str(SOURCE / ".venv/bin/pre-commit"), "run", "docs", "--all-files"],
     ]:
+        # A whole-site build; the limit guards against a hang, not build speed.
         actual = subprocess.run(
-            cmd, cwd=SOURCE, capture_output=True, text=True, timeout=30, check=False
+            cmd, cwd=SOURCE, capture_output=True, text=True, timeout=120, check=False
         )
         assert actual.returncode == 0, actual.stdout + actual.stderr
 
@@ -571,8 +572,9 @@ def test_changed_root_policy_requires_a_fresh_native_build(candidate: Path) -> N
     path = candidate / "GOVERNANCE.md"
     path.write_text(path.read_text() + "\n## Review ownership\n\nRetain source responsibility.\n")
     assert {"rendered_headings_differ", "rendered_text_differs"} <= _codes(candidate)[1]
+    # A whole-site build; the limit guards against a hang, not build speed.
     built = subprocess.run(
-        ["make", "docs"], cwd=candidate, capture_output=True, text=True, timeout=30, check=False
+        ["make", "docs"], cwd=candidate, capture_output=True, text=True, timeout=120, check=False
     )
     assert built.returncode == 0, built.stdout + built.stderr
     assert _codes(candidate) == (0, set())
