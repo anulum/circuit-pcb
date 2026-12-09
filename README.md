@@ -20,6 +20,7 @@ CIRCUIT-PCB — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-pcb)](https://api.reuse.software/info/github.com/anulum/circuit-pcb)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17618/badge)](https://www.bestpractices.dev/projects/17618)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985324.svg)](https://doi.org/10.5281/zenodo.24985324)
 
 Circuit PCB is being built to design and check printed circuit boards, deterministically and without machine learning in any decision. It covers:
 
@@ -118,7 +119,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a board sign-off, a fabricated board or a compliance certificate.
 
 ## Licence
