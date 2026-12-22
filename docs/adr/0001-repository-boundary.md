@@ -26,6 +26,7 @@ When layout and board-integrity analysis live apart, an analysis can be run on a
 ## Decision
 
 **What Circuit PCB owns:**
+
 - stackup specification;
 - layout;
 - design rule check report;
@@ -55,6 +56,7 @@ When layout and board-integrity analysis live apart, an analysis can be run on a
 **What it cannot qualify:** unimplemented schemas, checkers, analyses, board designs or fabricated boards.
 
 **Architectural consequences:**
+
 - Board integrity lives with the board, and field solving stays in Circuit Fields, so each integrity record cites one qualified field result.
 - `KiCad` runs strictly in a separate process.
 - Board layouts take the CERN-OHL-S-2.0 licence when they are added.

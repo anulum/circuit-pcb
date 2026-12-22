@@ -20,10 +20,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-PCB",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "fcc23d053c27ac118890df7d61f0b9f4dfb282d8c02032f52adc123d383b67ca",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "fb827ec134571627db7d2c953a8c08693835fd55edcc40756b8d553ad589d1ea",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",

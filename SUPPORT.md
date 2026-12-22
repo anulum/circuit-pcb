@@ -10,7 +10,7 @@ CIRCUIT-PCB — repository foundation
 
 # Support
 
-For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at protoscience@anulum.li.
+For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at <protoscience@anulum.li>.
 
 The repository foundation is under construction. There is no released package, board verification service, installation support commitment or qualified board flow. Do not rely on planned records for a layout, clearance, power-integrity, signal-integrity or electromagnetic-compatibility decision.
 

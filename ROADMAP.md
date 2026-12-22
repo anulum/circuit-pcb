@@ -13,6 +13,7 @@ CIRCUIT-PCB — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -28,12 +29,14 @@ CIRCUIT-PCB — repository foundation
 4. **Board integrity on field results from Circuit Fields.** It covers power-distribution impedance, DC drop and temperature, channels and electromagnetic pre-compliance.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - fabrication release, through Circuit Assembly and Circuit Manufacturing;
 - the first hardware design file, which brings the CERN-OHL-S-2.0 licence text and its REUSE annotations;
 - public activation and release.

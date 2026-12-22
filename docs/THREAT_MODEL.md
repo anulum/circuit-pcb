@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - board files and IPC-2581C or `KiCad` exchange files;
 - fabricator capability tables and material data;
 - field results, Touchstone data and equipment emission limits.
 
 They grant no authority to:
+
 - release fabrication data without approval;
 - claim electromagnetic-compatibility or safety compliance;
 - link `GPL` layout tools in-process or spend.
