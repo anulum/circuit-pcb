@@ -45,3 +45,5 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 - The CodeQL analysis uses the command-line tool 2.27.7 instead of 2.27.2, which fixes GHSA-xxjw-29hm-5vc9. The workflow passes no credential to the tool. It downloads the Python bundle, 111 MB instead of 693 MB.
 - The development lock moves filelock from 4.2.1 to 4.3.0, which fixes the 30 security advisories pip-audit reports for 4.2.1 (filelock is a development tool dependency). The dependency receipt records what moved, and every pinned digest follows the changed files.
+
+<!-- releases -->
