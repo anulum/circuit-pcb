@@ -353,8 +353,8 @@
     {
       "active_dependencies": [],
       "active_extras": [],
-      "installed_metadata_path": "chardet-7.7.0.dist-info/METADATA",
-      "installed_metadata_sha256": "1989d603002276a861d8c4f996bbd83dcad728458cafe0c9252abae1c467891c",
+      "installed_metadata_path": "chardet-7.8.0.dist-info/METADATA",
+      "installed_metadata_sha256": "76caa9f99f8128fe20b871f7382b9223b4853447c4397d5a795db87abbab407f",
       "licence_classifiers": [],
       "licence_expression": "0BSD",
       "licence_label": null,
@@ -364,14 +364,14 @@
       "requires_python": ">=3.10",
       "role": "transitive",
       "source_artifact": {
-        "bytes": 1658830,
-        "filename": "chardet-7.7.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 1814773,
+        "filename": "chardet-7.8.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "c519c10c315a675bcfd4b55c0e0de1859ca5a39881d8f69750500102c2fc5d2f",
-        "url": "https://files.pythonhosted.org/packages/ca/04/0b5fd38375ae182cec6446dd3121aaff5ae18fd12b98b10161a58b720db9/chardet-7.7.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "c0dd665e0c3143aa9679587913d44acd3836d372342a2d966e1dd549ee304421",
+        "url": "https://files.pythonhosted.org/packages/40/a6/89eddba04049953d9b74fc4cbcee6b9abd247e9e57905703637cdb9fa21c/chardet-7.8.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
       },
-      "source_metadata_observation_sha256": "7140489dbdcc577de995fae6e520153f70dfa7c1e90fd6a32e50d7451b29f826",
-      "version": "7.7.0"
+      "source_metadata_observation_sha256": "edc6fb3b28b1b673e0cc731da73c46e9b120ec008db5d1be6968bc05013c6fc8",
+      "version": "7.8.0"
     },
     {
       "active_dependencies": [],
@@ -505,7 +505,7 @@
         {
           "requirement": "chardet (>=5.1,!=6.*,<8)",
           "selected_name": "chardet",
-          "selected_version": "7.7.0"
+          "selected_version": "7.8.0"
         },
         {
           "requirement": "cyclonedx-python-lib[validation] (>=11.12,<12)",
@@ -3973,7 +3973,7 @@
       "native-tool-provenance.json": "7998422edefec3c3fd120415d424b503a91eccc91460fd1395f9e1f2b86fe6e9",
       "pyproject.toml": "862357e64cf7675bb7fcf24637fe3b01e674a9dd924136905233c4b6e16f2793",
       "requirements-dev.in": "535fc77c6ef499bbe1736c12308eb0a5a127ea64aaf35213be2016aefa9ae440",
-      "requirements-dev.txt": "7c4b7249e0f271358f3f33f643c679522ff036ce37518ca876c84c6c2be5a2be",
+      "requirements-dev.txt": "0d04850cecdaf5afcbf0842e5c1760cebf8ac3d759c44aefc5b05af2b5178bc9",
       "requirements-rejection.in": "465e986048388aee60054e99d5b11ce1300910b96da973bbcd42f9e6792c3757",
       "requirements-rejection.txt": "9286630a5a0024eaf4750cb7ca79896d9bcacb3c2f17fca041e4254520cf43ba",
       "workflow-provenance.json": "f9904f87221ebb70c17113082839de2a6ed8a2c54991c76caa91953ea6a8a697"
@@ -4040,7 +4040,7 @@
       "isoduration-20.11.0.dist-info/METADATA": "440045201154827793cad24bafbd54deca6800819259e3b17f6edbc06ca7b56b",
       "boolean_py-5.0.dist-info/METADATA": "9e43aeae17a73073abee61deb5fb267dfdf0eeb67d6e3123270b52aac5ed87fa",
       "rfc3986_validator-0.1.1.dist-info/METADATA": "feddd8265433ba7be465e1649b486ec83c4c78f593f36284e7ae6d655cae163c",
-      "chardet-7.7.0.dist-info/METADATA": "1989d603002276a861d8c4f996bbd83dcad728458cafe0c9252abae1c467891c",
+      "chardet-7.8.0.dist-info/METADATA": "76caa9f99f8128fe20b871f7382b9223b4853447c4397d5a795db87abbab407f",
       "markdown_it_py-4.4.0.dist-info/METADATA": "6d6998affd79e1e66d2f9c625bdaecd16dd1092ac3d415420bafc7a2ce981761",
       "watchdog-7.1.1.dist-info/METADATA": "f96d72e98e45da68e77ae7e865466ce36ab81cc623007eeb58b394ec9ca1887c",
       "pyyaml_env_tag-1.1.dist-info/METADATA": "ac57cea03088ce5f4a0e1eb6d4668fa49745492daa228d046e98b1a9813c7872",
