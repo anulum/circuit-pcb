@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # CIRCUIT-PCB — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CIRCUIT-PCB"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-pcb"
-LOCK_SHA256 = "2f31f5853cea809c8083ce1f728512a4e86e8bbccb3fca484438c4e54f3512b7"
+LOCK_SHA256 = "7a2aa382e48fe19c6d708a49c76435047ee7d05cf766ec274904c5af89322f31"
 MAX_INPUT_BYTES = 1_048_576
 #: The nine record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
